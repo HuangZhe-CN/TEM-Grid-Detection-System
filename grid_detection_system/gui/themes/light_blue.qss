@@ -1,0 +1,313 @@
+/* Light Blue Research Theme */
+/* Dynamic Palette placeholders will be substituted at runtime */
+/* __PRIMARY__, __HOVER__, __ACCENT__, __BORDER__, __BG__, __BG_ALT__, __TINT__, __TINT2__, __TAB_TEXT__, __SCROLL_HOVER__, __IMAGE_BORDER__ */
+
+QMainWindow, QWidget {
+    background: __BG__;
+    color: #1F2A37;
+    font-family: 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif;
+    font-size: 12px;
+}
+
+QGroupBox {
+    font-weight: 600;
+    font-size: 13px;
+    border: 1px solid __BORDER__;
+    border-radius: 6px;
+    margin-top: 20px;
+    padding-top: 16px;
+    background: #FFFFFF;
+}
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    left: 12px;
+    top: 6px;
+    padding: 0 6px;
+    color: __HOVER__;
+}
+
+QPushButton {
+    padding: 6px 12px;
+    min-height: 32px;
+    min-width: 80px;
+    border-radius: 6px;
+    background: #FFFFFF;
+    color: __PRIMARY__;
+    border: 1px solid __PRIMARY__;
+    font-weight: 600;
+}
+QPushButton:hover {
+    background: __TINT__;
+    border-color: __HOVER__;
+    color: __HOVER__;
+}
+QPushButton:pressed {
+    background: __TINT2__;
+    border-color: __HOVER__;
+}
+QPushButton:disabled {
+    background: #F2F6FB;
+    color: #A0AEC0;
+    border-color: #E2E8F0;
+}
+
+QPushButton#primaryButton {
+    background: __PRIMARY__;
+    color: #FFFFFF;
+    border: 1px solid __PRIMARY__;
+}
+QPushButton#primaryButton:hover {
+    background: __HOVER__;
+    border-color: __HOVER__;
+}
+
+QPushButton#dangerButton {
+    background: #FFFFFF;
+    color: #C53030;
+    border: 1px solid #E53E3E;
+}
+QPushButton#dangerButton:hover {
+    background: #FFF5F5;
+    border-color: #C53030;
+    color: #C53030;
+}
+
+QPushButton#successButton {
+    background: #38A169;
+    border-color: #2F855A;
+    color: #FFFFFF;
+}
+QPushButton#successButton:hover {
+    background: #2F855A;
+}
+
+QLineEdit, QPlainTextEdit, QTextEdit, QComboBox, QSpinBox, QDoubleSpinBox, QDateTimeEdit {
+    background: #FFFFFF;
+    color: #1F2A37;
+    border: 1px solid __BORDER__;
+    border-radius: 6px;
+    min-height: 30px;
+    padding: 4px 10px;
+}
+QPlainTextEdit, QTextEdit {
+    min-height: 80px;
+    font-family: 'Consolas', 'JetBrains Mono', monospace;
+    font-size: 12px;
+}
+
+QLineEdit:focus, QPlainTextEdit:focus, QTextEdit:focus, QComboBox:focus, QSpinBox:focus, QDoubleSpinBox:focus {
+    border: 2px solid __PRIMARY__;
+    outline: none;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 24px;
+}
+QComboBox::down-arrow {
+    width: 10px;
+    height: 6px;
+    image: none;
+    margin-right: 6px;
+    border: 6px solid transparent;
+    border-top-color: __PRIMARY__;
+}
+QComboBox QAbstractItemView {
+    border: 1px solid __BORDER__;
+    background: #FFFFFF;
+    selection-background-color: __TINT__;
+}
+
+QCheckBox {
+    spacing: 6px;
+}
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+}
+QCheckBox::indicator:unchecked {
+    border: 1px solid __BORDER__;
+    background: #FFFFFF;
+    border-radius: 3px;
+}
+QCheckBox::indicator:checked {
+    border: 1px solid __PRIMARY__;
+    background: __PRIMARY__;
+    border-radius: 3px;
+    image: url(icons/check.svg);
+}
+
+QProgressBar {
+    border: 1px solid __BORDER__;
+    border-radius: 6px;
+    text-align: center;
+    background: __BG_ALT__;
+    height: 18px;
+    color: #1F2A37;
+}
+QProgressBar::chunk {
+    background: __PRIMARY__;
+    border-radius: 6px;
+}
+
+QTabWidget::pane {
+    border: 1px solid __BORDER__;
+    border-radius: 8px;
+    background: #FFFFFF;
+    margin-top: 6px;
+    padding-top: 2px;
+}
+QTabBar::tab {
+    background: __BG_ALT__;
+    border: 1px solid __BORDER__;
+    border-bottom: none;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    padding: 4px 12px;
+    margin-bottom: -2px;
+    color: __TAB_TEXT__;
+    font-weight: 600;
+    min-width: 68px;
+    max-width: 180px;
+}
+QTabBar::tab:selected {
+    background: #FFFFFF;
+    color: __PRIMARY__;
+}
+QTabBar::tab:hover:!selected {
+    background: __TINT__;
+}
+
+QTableView, QTableWidget {
+    background: #FFFFFF;
+    border: 1px solid __BORDER__;
+    border-radius: 6px;
+    gridline-color: #E6EEF9;
+    selection-background-color: __TINT__;
+}
+QHeaderView::section {
+    background: __BG_ALT__;
+    color: #1F2A37;
+    border: none;
+    border-right: 1px solid #E6EEF9;
+    padding: 8px 10px;
+    font-weight: 600;
+}
+QHeaderView::section:last {
+    border-right: none;
+}
+
+QScrollBar:vertical {
+    background: __BG_ALT__;
+    width: 12px;
+    margin: 0;
+    border-radius: 6px;
+}
+QScrollBar::handle:vertical {
+    background: __BORDER__;
+    min-height: 20px;
+    border-radius: 6px;
+}
+QScrollBar::handle:vertical:hover {
+    background: __SCROLL_HOVER__;
+}
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+QPushButton#secondaryButton {
+    background: #FFFFFF;
+    color: __PRIMARY__;
+    border: 1px solid __PRIMARY__;
+}
+QPushButton#secondaryButton:hover {
+    background: __TINT__;
+    border-color: __HOVER__;
+    color: __HOVER__;
+}
+
+QLabel#panelTitle {
+    font-size: 16px;
+    font-weight: 700;
+    color: __PRIMARY__;
+    margin-bottom: 8px;
+}
+
+QLabel#titleLabel {
+    font-size: 14px;
+    font-weight: 600;
+    color: __HOVER__;
+}
+
+QLabel#subtitleLabel {
+    color: #6B7280;
+    font-size: 11px;
+}
+
+QToolBar#imageToolbar {
+    background: #FFFFFF;
+    border: 1px solid __BORDER__;
+    border-radius: 6px;
+    padding: 2px 4px;
+    spacing: 3px;
+}
+QToolBar#imageToolbar::separator {
+    height: 18px;
+    width: 1px;
+    background: __BORDER__;
+    margin: 0 4px;
+}
+
+QFrame#actionBar {
+    background: __BG_ALT__;
+    border: 1px solid __BORDER__;
+    border-radius: 6px;
+}
+
+QMainWindow::separator {
+    background: __BORDER__;
+    width: 1px;
+    height: 1px;
+}
+
+QToolBar {
+    background: #FFFFFF;
+    border-bottom: 1px solid __BORDER__;
+    spacing: 8px;
+    padding: 4px;
+}
+
+QToolBar QToolButton {
+    background: transparent;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 10px;
+    color: __PRIMARY__;
+    font-weight: 600;
+    min-width: 60px;
+}
+
+QToolBar QToolButton:hover {
+    background: __TINT__;
+    color: __HOVER__;
+}
+
+QToolBar QToolButton:pressed {
+    background: __TINT2__;
+}
+
+QLabel#imageDisplayLabel,
+QGraphicsView#imageDisplayLabel {
+    border: 1px dashed __IMAGE_BORDER__;
+    background: #FFFFFF;
+    color: #6B7280;
+    border-radius: 8px;
+}
+
+/* 优化表单布局 */
+QFormLayout QLabel {
+    min-width: 80px;
+    font-weight: 500;
+}

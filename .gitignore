@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+venv_grid_detection/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code
+.claude/
+
+# Data and output (not core code)
+corrected_images/
+detection/
+heatmaps/
+images/
+slices/
+test_mappings/
+test_mapping.py
+slice_workflow_grid_overview.png
+slice_workflow_workflow_report.json
+
+# Old version
+mos2 v2.1/
+
+# Grid output artifacts
+grid_detection_system/grid_coordinates_output/
+grid_detection_system/grid_coordinates_output_fixed/
+grid_detection_system/grid_filter_imgs/
+
+# AI Models (too large for GitHub)
+grid_detection_system/models/

@@ -1,0 +1,26 @@
+{
+  "target_angle_deg": 45.0,
+  "tolerance_deg": 0.5,
+  "membrane_threshold": 0.75,
+  "grid_size": 9,
+  "white_threshold": 250,
+  "edge_strip_width": 80,
+  "input_dir": "data/input",
+  "output_dir": "data/output",
+  "temp_dir": "data/temp",
+  "log_level": "INFO",
+  "log_file": null,
+  "debug_mode": false,
+  "save_intermediate": false,
+  "parallel_processing": true,
+  "grid_slicing": {
+    "default_input_dir": "E:/研究生保存/课题相关/网格识别/corrected_images",
+    "default_output_dir": "E:/研究生保存/课题相关/网格识别/Slice_image_images",
+    "default_format": "png",
+    "default_file_pattern": "*_corrected.png",
+    "default_batch_mode": true,
+    "auto_create_output_dir": true,
+    "save_processing_report": true,
+    "include_grid_coordinates": true
+  }
+}
